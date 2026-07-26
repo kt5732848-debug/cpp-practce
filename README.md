@@ -1,1 +1,2 @@
 # cpp-practce
+first code
